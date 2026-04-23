@@ -27,7 +27,7 @@ int main() {
         return 0;
     }
 
-    //chetem ostanalite dumi i gledame dali uslowieto e izpulneno
+    //chetem ostanalite dumi i gledame dali uslowieto e izpulneno pravilno
     while (fscanf(inputFile, "%s", buffer) == 1) {
         char *lastSavedWord = resultWords[count - 1]; //wzimame poslednata prochetena duma do momenta
         int lastCharIndex = strlen(lastSavedWord) - 1;
